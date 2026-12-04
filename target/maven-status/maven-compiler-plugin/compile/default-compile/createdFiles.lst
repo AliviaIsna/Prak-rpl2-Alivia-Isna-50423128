@@ -1,0 +1,16 @@
+service\MahasiswaService.class
+Model\DataMahasiswa.class
+View\ViewMahasiswa$3.class
+View\ViewMahasiswa$4.class
+View\ViewMahasiswa$8.class
+View\ViewMahasiswa.class
+View\ViewMahasiswa$7.class
+config\HibernateUtil.class
+View\ViewMahasiswa$2.class
+View\ViewMahasiswa$5.class
+dao\MahasiswaDAO.class
+Controller\ControllerMahasiswa.class
+Main\Main.class
+aspect\LoggingAspect.class
+View\ViewMahasiswa$1.class
+View\ViewMahasiswa$6.class
